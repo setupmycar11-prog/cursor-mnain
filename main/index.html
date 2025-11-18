@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Trails — Nature-Focused Travel Studio</title>
+    <meta
+      name="description"
+      content="Aurora Trails designs slow-travel adventures that immerse you in wild landscapes while protecting them."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Aurora Trails</a>
+        <nav aria-label="Primary">
+          <a class="nav-link active" href="index.html">Home</a>
+          <a class="nav-link" href="journeys.html">Journeys</a>
+        </nav>
+        <a class="btn ghost" href="journeys.html">Plan a Journey</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Slow travel studio</p>
+            <h1>Designing nature-first adventures that feel personal.</h1>
+            <p class="lead">
+              We craft two-to-six day itineraries that balance discovery with rest
+              so you can savor every sunrise, trail, and shared meal without the rush.
+            </p>
+            <div class="hero-cta">
+              <a class="btn" href="journeys.html">Browse curated journeys</a>
+              <button class="link-btn" type="button">Schedule a call →</button>
+            </div>
+            <ul class="stat-list" aria-label="Highlights">
+              <li>
+                <span class="stat-value">120+</span>
+                <span class="stat-label">Custom retreats planned</span>
+              </li>
+              <li>
+                <span class="stat-value">38%</span>
+                <span class="stat-label">Average slower pace</span>
+              </li>
+              <li>
+                <span class="stat-value">92%</span>
+                <span class="stat-label">Return ready for another</span>
+              </li>
+            </ul>
+          </div>
+          <div class="hero-card" role="img" aria-label="Forest trail at sunrise">
+            <p class="card-title">Current mood</p>
+            <h3>Mist, moss, and a thermos of cedar tea.</h3>
+            <p>
+              Each Aurora Trails route is scouted in person so every pause point—
+              from lodge decks to hidden coves—feels intentional.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Trail snacks mapped</span>
+              <span class="chip">Local guides</span>
+              <span class="chip">Leave No Trace</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="module" aria-labelledby="principles-title">
+        <div class="container">
+          <p class="eyebrow">What matters</p>
+          <div class="section-head">
+            <h2 id="principles-title">Principles behind every itinerary</h2>
+            <a class="link-btn" href="journeys.html">See them in action</a>
+          </div>
+          <div class="card-grid">
+            <article class="info-card">
+              <h3>Local-first stays</h3>
+              <p>
+                Partner properties are independently owned, pay fair wages, and
+                reinvest in their ecosystems.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Intentional pacing</h3>
+              <p>
+                Built-in white space lets you wander markets, nap in hammocks, or hike
+                one more ridge.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Regenerative impact</h3>
+              <p>
+                Fees fund trail maintenance, cultural workshops, and carbon removal.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="module shaded" aria-labelledby="testimonial-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Field notes</p>
+            <h2 id="testimonial-title">“I finally felt unhurried.”</h2>
+          </div>
+          <p class="quote">
+            “Every moment felt handcrafted. We foraged breakfast, soaked in a riverside
+            sauna, then drifted through a fjord at sunset. The downtime made it all sink in.”
+          </p>
+          <p class="quote-author">Maya • Lofoten Islands Retreat</p>
+        </div>
+      </section>
+
+      <section class="module" aria-labelledby="newsletter-title">
+        <div class="container newsletter">
+          <div>
+            <p class="eyebrow">Stay inspired</p>
+            <h2 id="newsletter-title">Monthly field dispatch</h2>
+            <p>
+              Trail-tested tips, gear we actually use, and the latest openings on limited
+              departures.
+            </p>
+          </div>
+          <form class="newsletter-form" novalidate>
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" placeholder="you@example.com" required />
+            <button class="btn" type="submit">Get the dispatch</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="logo">Aurora Trails</p>
+          <p>Slow travel studio shaping restorative adventures.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="journeys.html">Journeys</a>
+          <a href="mailto:hello@auroratrails.com">hello@auroratrails.com</a>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> Aurora Trails. All rights reserved.</p>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById('year');
+      yearSpan.textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

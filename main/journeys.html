@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Trails Journeys</title>
+    <meta
+      name="description"
+      content="Browse curated Aurora Trails itineraries and understand how we design each slow-travel experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">Aurora Trails</a>
+        <nav aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="journeys.html">Journeys</a>
+        </nav>
+        <a class="btn ghost" href="#start">Build yours</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container narrow">
+          <p class="eyebrow">Curated collections</p>
+          <h1>Journeys that breathe with the landscape.</h1>
+          <p class="lead">
+            Choose from our seasonal capsules below or use them as a starting point for your custom itinerary.
+          </p>
+        </div>
+      </section>
+
+      <section class="module" aria-labelledby="itinerary-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="itinerary-title">Featured itineraries</h2>
+            <p class="section-subtitle">Each capsule includes lodging, guides, meals, and regenerative add-ons.</p>
+          </div>
+          <div class="itinerary-grid">
+            <article class="itinerary-card">
+              <p class="eyebrow">Summer</p>
+              <h3>Lofoten Island Drift</h3>
+              <ul>
+                <li>5 days • Arctic Norway</li>
+                <li>Private sauna boat + midnight kayak</li>
+                <li>Glacial foraging workshop</li>
+              </ul>
+              <a class="link-btn" href="#start">Hold a spot</a>
+            </article>
+            <article class="itinerary-card">
+              <p class="eyebrow">Autumn</p>
+              <h3>Canadian Shield Retreat</h3>
+              <ul>
+                <li>4 days • Laurentian forests</li>
+                <li>Cabin hopping by canoe</li>
+                <li>Mushroom dye studio</li>
+              </ul>
+              <a class="link-btn" href="#start">Request details</a>
+            </article>
+            <article class="itinerary-card">
+              <p class="eyebrow">Winter</p>
+              <h3>Patagonian Glow</h3>
+              <ul>
+                <li>6 days • Los Glaciares</li>
+                <li>Horseback traverse + glacier camp</li>
+                <li>Open-fire tasting menu</li>
+              </ul>
+              <a class="link-btn" href="#start">Join the list</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="start" class="module shaded" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">How it works</p>
+            <h2 id="process-title">From spark to itinerary</h2>
+          </div>
+          <ol class="process-list">
+            <li>
+              <h3>Discovery call</h3>
+              <p>We align on energy levels, dream locations, and dietary needs.</p>
+            </li>
+            <li>
+              <h3>Route design</h3>
+              <p>We refine pacing, transport, and hosts. Two revisions included.</p>
+            </li>
+            <li>
+              <h3>Field kit delivery</h3>
+              <p>Your digital guide, offline maps, and surprise welcome kit arrive.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="module" aria-labelledby="faq-title">
+        <div class="container faq">
+          <div>
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">Answers before you pack</h2>
+            <p>
+              Still curious? Email us and we will reply within two travel days.
+            </p>
+          </div>
+          <div class="faq-items">
+            <details open>
+              <summary>How custom can we get?</summary>
+              <p>
+                Completely. We book only one group per date range so you can swap hikes, add guest experts,
+                or extend with self-guided days.
+              </p>
+            </details>
+            <details>
+              <summary>Do you handle flights?</summary>
+              <p>
+                We provide recommended routes and partner agencies, but you decide how you’d like to book.
+              </p>
+            </details>
+            <details>
+              <summary>Is there a deposit?</summary>
+              <p>
+                A 30% deposit confirms your dates; the balance is due 30 days before departure.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="logo">Aurora Trails</p>
+          <p>Slow travel studio shaping restorative adventures.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="journeys.html">Journeys</a>
+          <a href="mailto:hello@auroratrails.com">hello@auroratrails.com</a>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> Aurora Trails. All rights reserved.</p>
+    </footer>
+
+    <script>
+      const yearSpan = document.getElementById('year');
+      yearSpan.textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
